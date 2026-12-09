@@ -1,0 +1,118 @@
+week,dataset,task_type,target,model,metric,score,split,notes
+W02,AirPassengers,forecasting,passengers,"ARIMA(2, 1, 1)",mae,81.87070966415125,last_24_months,monthly data; chronological holdout
+W02,AirPassengers,forecasting,passengers,naive_last_value,mae,115.25,last_24_months,monthly data; chronological holdout
+W02,AirPassengers,forecasting,passengers,seasonal_naive_12,mae,71.25,last_24_months,monthly data; chronological holdout
+W02,AirPassengers,forecasting,passengers,"ARIMA(2, 1, 1)",mape,16.26357349908502,last_24_months,monthly data; chronological holdout
+W02,AirPassengers,forecasting,passengers,naive_last_value,mape,23.577467413678153,last_24_months,monthly data; chronological holdout
+W02,AirPassengers,forecasting,passengers,seasonal_naive_12,mape,15.523355162420376,last_24_months,monthly data; chronological holdout
+W02,AirPassengers,forecasting,passengers,"ARIMA(2, 1, 1)",rmse,107.84482224676108,last_24_months,monthly data; chronological holdout
+W02,AirPassengers,forecasting,passengers,naive_last_value,rmse,137.32898455897794,last_24_months,monthly data; chronological holdout
+W02,AirPassengers,forecasting,passengers,seasonal_naive_12,rmse,76.99458855443457,last_24_months,monthly data; chronological holdout
+W03,Diabetes,regression,disease_progression,dummy_mean,mae,65.52742168150024,75_25_random_state_42,linear models vs dummy baseline
+W03,Diabetes,regression,disease_progression,lasso_alpha_0.01,mae,41.541834112853856,75_25_random_state_42,linear models vs dummy baseline
+W03,Diabetes,regression,disease_progression,linear_regression,mae,41.54850685988061,75_25_random_state_42,linear models vs dummy baseline
+W03,Diabetes,regression,disease_progression,ridge_alpha_1,mae,41.507341526057814,75_25_random_state_42,linear models vs dummy baseline
+W03,Diabetes,regression,disease_progression,dummy_mean,r2,-0.0140167234905792,75_25_random_state_42,linear models vs dummy baseline
+W03,Diabetes,regression,disease_progression,lasso_alpha_0.01,r2,0.4851097459889826,75_25_random_state_42,linear models vs dummy baseline
+W03,Diabetes,regression,disease_progression,linear_regression,r2,0.4849058889476756,75_25_random_state_42,linear models vs dummy baseline
+W03,Diabetes,regression,disease_progression,ridge_alpha_1,r2,0.4858961827089975,75_25_random_state_42,linear models vs dummy baseline
+W03,Diabetes,regression,disease_progression,dummy_mean,rmse,74.88122548938378,75_25_random_state_42,linear models vs dummy baseline
+W03,Diabetes,regression,disease_progression,lasso_alpha_0.01,rmse,53.359004719409434,75_25_random_state_42,linear models vs dummy baseline
+W03,Diabetes,regression,disease_progression,linear_regression,rmse,53.369566710321955,75_25_random_state_42,linear models vs dummy baseline
+W03,Diabetes,regression,disease_progression,ridge_alpha_1,rmse,53.31823922016362,75_25_random_state_42,linear models vs dummy baseline
+W03,Wine,classification,wine_class,dummy_most_frequent,accuracy,0.4,75_25_stratified_random_state_42,logistic regression and k-NN vs dummy baseline
+W03,Wine,classification,wine_class,knn_5,accuracy,0.9333333333333332,75_25_stratified_random_state_42,logistic regression and k-NN vs dummy baseline
+W03,Wine,classification,wine_class,logistic_regression,accuracy,1.0,75_25_stratified_random_state_42,logistic regression and k-NN vs dummy baseline
+W03,Wine,classification,wine_class,dummy_most_frequent,f1_macro,0.1904761904761904,75_25_stratified_random_state_42,logistic regression and k-NN vs dummy baseline
+W03,Wine,classification,wine_class,knn_5,f1_macro,0.9314285714285714,75_25_stratified_random_state_42,logistic regression and k-NN vs dummy baseline
+W03,Wine,classification,wine_class,logistic_regression,f1_macro,1.0,75_25_stratified_random_state_42,logistic regression and k-NN vs dummy baseline
+W04,Digits,classification,digit,dummy_most_frequent,accuracy,0.1022222222222222,75_25_stratified_random_state_42,baselines plus RBF SVM tuned by 5-fold cross-validation
+W04,Digits,classification,digit,knn_5,accuracy,0.9644444444444444,75_25_stratified_random_state_42,baselines plus RBF SVM tuned by 5-fold cross-validation
+W04,Digits,classification,digit,linear_svm,accuracy,0.9511111111111112,75_25_stratified_random_state_42,baselines plus RBF SVM tuned by 5-fold cross-validation
+W04,Digits,classification,digit,rbf_svm_default,accuracy,0.98,75_25_stratified_random_state_42,baselines plus RBF SVM tuned by 5-fold cross-validation
+W04,Digits,classification,digit,rbf_svm_tuned_cv,accuracy,0.98,75_25_stratified_random_state_42,baselines plus RBF SVM tuned by 5-fold cross-validation
+W04,Digits,classification,digit,dummy_most_frequent,f1_macro,0.0185483870967741,75_25_stratified_random_state_42,baselines plus RBF SVM tuned by 5-fold cross-validation
+W04,Digits,classification,digit,knn_5,f1_macro,0.964162967643332,75_25_stratified_random_state_42,baselines plus RBF SVM tuned by 5-fold cross-validation
+W04,Digits,classification,digit,linear_svm,f1_macro,0.9507357133896996,75_25_stratified_random_state_42,baselines plus RBF SVM tuned by 5-fold cross-validation
+W04,Digits,classification,digit,rbf_svm_default,f1_macro,0.979922728464422,75_25_stratified_random_state_42,baselines plus RBF SVM tuned by 5-fold cross-validation
+W04,Digits,classification,digit,rbf_svm_tuned_cv,f1_macro,0.979922728464422,75_25_stratified_random_state_42,baselines plus RBF SVM tuned by 5-fold cross-validation
+W05,Wine,classification,wine_class,bagging_trees_100,accuracy,1.0,75_25_stratified_random_state_42,single decision tree vs bagging-style ensembles
+W05,Wine,classification,wine_class,decision_tree_depth_3,accuracy,0.9555555555555556,75_25_stratified_random_state_42,single decision tree vs bagging-style ensembles
+W05,Wine,classification,wine_class,decision_tree_unpruned,accuracy,0.9555555555555556,75_25_stratified_random_state_42,single decision tree vs bagging-style ensembles
+W05,Wine,classification,wine_class,dummy_most_frequent,accuracy,0.4,75_25_stratified_random_state_42,single decision tree vs bagging-style ensembles
+W05,Wine,classification,wine_class,extra_trees_200,accuracy,1.0,75_25_stratified_random_state_42,single decision tree vs bagging-style ensembles
+W05,Wine,classification,wine_class,random_forest_200,accuracy,1.0,75_25_stratified_random_state_42,single decision tree vs bagging-style ensembles
+W05,Wine,classification,wine_class,bagging_trees_100,f1_macro,1.0,75_25_stratified_random_state_42,single decision tree vs bagging-style ensembles
+W05,Wine,classification,wine_class,decision_tree_depth_3,f1_macro,0.9564691338541256,75_25_stratified_random_state_42,single decision tree vs bagging-style ensembles
+W05,Wine,classification,wine_class,decision_tree_unpruned,f1_macro,0.9564691338541256,75_25_stratified_random_state_42,single decision tree vs bagging-style ensembles
+W05,Wine,classification,wine_class,dummy_most_frequent,f1_macro,0.1904761904761904,75_25_stratified_random_state_42,single decision tree vs bagging-style ensembles
+W05,Wine,classification,wine_class,extra_trees_200,f1_macro,1.0,75_25_stratified_random_state_42,single decision tree vs bagging-style ensembles
+W05,Wine,classification,wine_class,random_forest_200,f1_macro,1.0,75_25_stratified_random_state_42,single decision tree vs bagging-style ensembles
+W06,Breast Cancer Wisconsin,classification,diagnosis,decision_tree_depth_3,accuracy,0.944055944055944,75_25_stratified_random_state_42,boosting variants plus a SHAP-selected feature subset
+W06,Breast Cancer Wisconsin,classification,diagnosis,dummy_most_frequent,accuracy,0.6293706293706294,75_25_stratified_random_state_42,boosting variants plus a SHAP-selected feature subset
+W06,Breast Cancer Wisconsin,classification,diagnosis,gradient_boosting_100,accuracy,0.958041958041958,75_25_stratified_random_state_42,boosting variants plus a SHAP-selected feature subset
+W06,Breast Cancer Wisconsin,classification,diagnosis,gradient_boosting_shap_top6,accuracy,0.944055944055944,75_25_stratified_random_state_42,boosting variants plus a SHAP-selected feature subset
+W06,Breast Cancer Wisconsin,classification,diagnosis,hist_gradient_boosting,accuracy,0.965034965034965,75_25_stratified_random_state_42,boosting variants plus a SHAP-selected feature subset
+W06,Breast Cancer Wisconsin,classification,diagnosis,random_forest_200,accuracy,0.958041958041958,75_25_stratified_random_state_42,boosting variants plus a SHAP-selected feature subset
+W06,Breast Cancer Wisconsin,classification,diagnosis,decision_tree_depth_3,f1_macro,0.9395604395604396,75_25_stratified_random_state_42,boosting variants plus a SHAP-selected feature subset
+W06,Breast Cancer Wisconsin,classification,diagnosis,dummy_most_frequent,f1_macro,0.3862660944206008,75_25_stratified_random_state_42,boosting variants plus a SHAP-selected feature subset
+W06,Breast Cancer Wisconsin,classification,diagnosis,gradient_boosting_100,f1_macro,0.9542838874680306,75_25_stratified_random_state_42,boosting variants plus a SHAP-selected feature subset
+W06,Breast Cancer Wisconsin,classification,diagnosis,gradient_boosting_shap_top6,f1_macro,0.9395604395604396,75_25_stratified_random_state_42,boosting variants plus a SHAP-selected feature subset
+W06,Breast Cancer Wisconsin,classification,diagnosis,hist_gradient_boosting,f1_macro,0.9620669531540136,75_25_stratified_random_state_42,boosting variants plus a SHAP-selected feature subset
+W06,Breast Cancer Wisconsin,classification,diagnosis,random_forest_200,f1_macro,0.9546703296703296,75_25_stratified_random_state_42,boosting variants plus a SHAP-selected feature subset
+W06,Breast Cancer Wisconsin,classification,diagnosis,decision_tree_depth_3,roc_auc,0.9463312368972748,75_25_stratified_random_state_42,boosting variants plus a SHAP-selected feature subset
+W06,Breast Cancer Wisconsin,classification,diagnosis,dummy_most_frequent,roc_auc,0.5,75_25_stratified_random_state_42,boosting variants plus a SHAP-selected feature subset
+W06,Breast Cancer Wisconsin,classification,diagnosis,gradient_boosting_100,roc_auc,0.9924528301886792,75_25_stratified_random_state_42,boosting variants plus a SHAP-selected feature subset
+W06,Breast Cancer Wisconsin,classification,diagnosis,gradient_boosting_shap_top6,roc_auc,0.9909853249475892,75_25_stratified_random_state_42,boosting variants plus a SHAP-selected feature subset
+W06,Breast Cancer Wisconsin,classification,diagnosis,hist_gradient_boosting,roc_auc,0.9941299790356394,75_25_stratified_random_state_42,boosting variants plus a SHAP-selected feature subset
+W06,Breast Cancer Wisconsin,classification,diagnosis,random_forest_200,roc_auc,0.9948637316561844,75_25_stratified_random_state_42,boosting variants plus a SHAP-selected feature subset
+W07,Iris,clustering,species_revealed_for_evaluation,dbscan_eps0.4_min4,ari,0.4164429693284506,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,dbscan_eps0.5_min5,ari,0.4420986685885924,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,dbscan_eps0.7_min5,ari,0.5400773829118303,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,dbscan_eps0.9_min5,ari,0.5517553852833211,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,kmeans_k2,ari,0.5681159420289855,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,kmeans_k3,ari,0.6201351808870379,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,kmeans_k4,ari,0.4728177114181946,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,kmeans_k5,ari,0.4348193730457166,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,dbscan_eps0.4_min4,n_clusters,5.0,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,dbscan_eps0.5_min5,n_clusters,2.0,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,dbscan_eps0.7_min5,n_clusters,2.0,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,dbscan_eps0.9_min5,n_clusters,2.0,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,kmeans_k2,n_clusters,2.0,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,kmeans_k3,n_clusters,3.0,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,kmeans_k4,n_clusters,4.0,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,kmeans_k5,n_clusters,5.0,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,dbscan_eps0.4_min4,noise_fraction,0.4066666666666667,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,dbscan_eps0.5_min5,noise_fraction,0.2266666666666666,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,dbscan_eps0.7_min5,noise_fraction,0.04,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,dbscan_eps0.9_min5,noise_fraction,0.0266666666666666,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,kmeans_k2,noise_fraction,0.0,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,kmeans_k3,noise_fraction,0.0,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,kmeans_k4,noise_fraction,0.0,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,kmeans_k5,noise_fraction,0.0,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,dbscan_eps0.4_min4,silhouette,0.5015484210094494,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,dbscan_eps0.5_min5,silhouette,0.6558885287002018,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,dbscan_eps0.7_min5,silhouette,0.6017954437722106,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,dbscan_eps0.9_min5,silhouette,0.5979413783542474,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,kmeans_k2,silhouette,0.5817500491982808,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,kmeans_k3,silhouette,0.4599482392051863,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,kmeans_k4,silhouette,0.3869410415442781,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W07,Iris,clustering,species_revealed_for_evaluation,kmeans_k5,silhouette,0.3459012795948778,full_dataset_scaled,unsupervised fit; ARI uses the labels for evaluation only
+W08,Digits,classification,digit,dummy_most_frequent,accuracy,0.1022222222222222,75_25_stratified_random_state_42,classical baselines vs MLP variants
+W08,Digits,classification,digit,knn_5,accuracy,0.9644444444444444,75_25_stratified_random_state_42,classical baselines vs MLP variants
+W08,Digits,classification,digit,logistic_regression,accuracy,0.9777777777777776,75_25_stratified_random_state_42,classical baselines vs MLP variants
+W08,Digits,classification,digit,mlp_64_32,accuracy,0.9666666666666668,75_25_stratified_random_state_42,classical baselines vs MLP variants
+W08,Digits,classification,digit,mlp_64_32_dropout_0.2,accuracy,0.9733333333333334,75_25_stratified_random_state_42,classical baselines vs MLP variants
+W08,Digits,classification,digit,dummy_most_frequent,f1_macro,0.0185483870967741,75_25_stratified_random_state_42,classical baselines vs MLP variants
+W08,Digits,classification,digit,knn_5,f1_macro,0.964162967643332,75_25_stratified_random_state_42,classical baselines vs MLP variants
+W08,Digits,classification,digit,logistic_regression,f1_macro,0.9776411985388958,75_25_stratified_random_state_42,classical baselines vs MLP variants
+W08,Digits,classification,digit,mlp_64_32,f1_macro,0.9661455819258856,75_25_stratified_random_state_42,classical baselines vs MLP variants
+W08,Digits,classification,digit,mlp_64_32_dropout_0.2,f1_macro,0.9729484902090824,75_25_stratified_random_state_42,classical baselines vs MLP variants
+W09,CIFAR-10 subset,image_classification,object_class,mobilenetv2_frozen_features,accuracy,0.718,balanced_500_train_100_test_per_class,simple CNN from scratch vs frozen pretrained MobileNetV2
+W09,CIFAR-10 subset,image_classification,object_class,simple_cnn_from_scratch,accuracy,0.512,balanced_500_train_100_test_per_class,simple CNN from scratch vs frozen pretrained MobileNetV2
+W09,CIFAR-10 subset,image_classification,object_class,mobilenetv2_frozen_features,f1_macro,0.7157410743393051,balanced_500_train_100_test_per_class,simple CNN from scratch vs frozen pretrained MobileNetV2
+W09,CIFAR-10 subset,image_classification,object_class,simple_cnn_from_scratch,f1_macro,0.505853577388933,balanced_500_train_100_test_per_class,simple CNN from scratch vs frozen pretrained MobileNetV2
+W10,Emotion subset,text_classification,emotion,distilbert_finetuned_emotion,accuracy,0.87,train_4000_test_1000_random_state_42,bag-of-words baseline vs fine-tuned DistilBERT
+W10,Emotion subset,text_classification,emotion,tfidf_logistic_regression,accuracy,0.654,train_4000_test_1000_random_state_42,bag-of-words baseline vs fine-tuned DistilBERT
+W10,Emotion subset,text_classification,emotion,distilbert_finetuned_emotion,f1_macro,0.7302280544398029,train_4000_test_1000_random_state_42,bag-of-words baseline vs fine-tuned DistilBERT
+W10,Emotion subset,text_classification,emotion,tfidf_logistic_regression,f1_macro,0.41648139659344147,train_4000_test_1000_random_state_42,bag-of-words baseline vs fine-tuned DistilBERT
