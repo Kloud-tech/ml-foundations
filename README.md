@@ -1,4 +1,4 @@
-# Machine Learning & Data Mining: Coursework Portfolio
+# Machine Learning Foundations: From EDA to Transformers
 
 Ten hands-on notebooks covering the core machine learning workflow, from exploratory data analysis and classical models to deep learning for images and text. I completed them as weekly assignments for my **Machine Learning & Data Mining** course.
 
