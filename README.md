@@ -48,4 +48,4 @@ All datasets download automatically: from scikit-learn, seaborn, torchvision or 
 
 ## Acknowledgements
 
-The course instructor designed the assignment structure, exercise statements, self-checks and the benchmark helper (`common/dmml_benchmark.py`). The implementations, experiments and results are my own work.
+The course instructor designed the assignment structure, exercise statements, self-checks and the benchmark helper (`common/dmml_benchmark.py`). The implementations and experiments were developed by me with AI assistance (Claude).
